@@ -1,5 +1,7 @@
 # 達文西重生專案 | Leonardo Reborn for Humanity
 
+![Leonardo Reborn for Humanity](assets/title-cursive.webp)
+
 *達文西重生專案*
 
 把達文西的工程設計，重新做成今天真正能用的現代產品——挑選標準是對全體人類的最大效益，而不是新奇。
